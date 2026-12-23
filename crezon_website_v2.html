@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080a08">
+  <meta name="description" content="CREZON — Affordable poster design, logo branding, video editing and business websites in Ara, Bihar. Get a free demo.">
+  <title>CREZON — Your Ideas. Our Creativity.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <style>
+    :root{--bg:#080a08;--panel:#101510;--panel2:#141b14;--line:rgba(255,255,255,.09);--green:#b6ff3b;--green2:#d5ff8a;--text:#f5f7f1;--muted:#a2aa9c;--radius:22px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:'DM Sans',sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(circle at 80% 8%,rgba(182,255,59,.09),transparent 28%),radial-gradient(circle at 5% 42%,rgba(182,255,59,.045),transparent 24%)}
+    a{color:inherit;text-decoration:none}
+    button,input,select,textarea{font:inherit}
+    .container{width:min(1140px,calc(100% - 40px));margin:auto}
+    .topbar{border-bottom:1px solid var(--line);font-size:12px;color:var(--muted);padding:8px 0}
+    .topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .topbar i{color:var(--green);margin-right:6px}
+    header{position:sticky;top:0;z-index:50;background:rgba(8,10,8,.84);backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand{font:700 27px 'Space Grotesk',sans-serif;letter-spacing:-1.5px}
+    .brand span{color:var(--green)}
+    .navlinks{display:flex;align-items:center;gap:25px;color:#c5cbbf;font-size:13px}
+    .navlinks a:hover{color:var(--green)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:999px;padding:12px 19px;background:var(--green);color:#10140b;font-weight:700;font-size:13px;transition:.2s;cursor:pointer}
+    .nav-cta:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(182,255,59,.18)}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:12px;padding:9px 12px;font-size:18px}
+    .hero{padding:92px 0 76px;position:relative}
+    .hero-grid{display:grid;grid-template-columns:1.13fr .87fr;align-items:center;gap:50px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(182,255,59,.25);color:var(--green2);background:rgba(182,255,59,.07);border-radius:999px;padding:7px 12px;font-size:11px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+    .eyebrow b{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+    h1,h2,h3{font-family:'Space Grotesk',sans-serif;line-height:1.1;letter-spacing:-1px}
+    h1{font-size:clamp(46px,6.5vw,78px);margin:22px 0}
+    h1 span,.accent{color:var(--green)}
+    .hero-copy{max-width:560px;color:var(--muted);font-size:16px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:30px 0}
+    .btn.secondary{background:transparent;border:1px solid var(--line);color:var(--text)}
+    .hero-note{font-size:12px;color:var(--muted)}
+    .hero-note i{color:var(--green);margin-right:6px}
+    .hero-art{position:relative;min-height:390px;display:grid;place-items:center}
+    .orbit{width:min(350px,85vw);aspect-ratio:1;border:1px solid rgba(182,255,59,.19);border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 90px rgba(182,255,59,.07),inset 0 0 70px rgba(182,255,59,.035)}
+    .orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed rgba(182,255,59,.22);border-radius:50%;inset:26px}
+    .orbit:after{inset:58px;border-style:solid;opacity:.55}
+    .orbit-logo{font:700 58px 'Space Grotesk';letter-spacing:-4px;z-index:1}
+    .orbit-logo span{color:var(--green)}
+    .float-card{position:absolute;background:rgba(19,26,18,.92);border:1px solid var(--line);padding:13px 16px;border-radius:15px;box-shadow:0 18px 55px rgba(0,0,0,.35);font-size:12px;color:#dfe5d8}
+    .float-card i{color:var(--green);margin-right:7px}
+    .fc1{top:35px;right:0}.fc2{bottom:45px;left:0}.fc3{bottom:15px;right:15px}
+    .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0}
+    .stats-grid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center}
+    .stats strong{display:block;font:700 20px 'Space Grotesk';color:var(--green)}
+    .stats span{font-size:12px;color:var(--muted)}
+    section{padding:82px 0}
+    .section-head{max-width:650px;margin-bottom:35px}
+    .section-head h2{font-size:clamp(31px,4vw,46px);margin:13px 0}
+    .section-head p{color:var(--muted);font-size:14px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .card{background:linear-gradient(145deg,rgba(20,27,20,.96),rgba(13,17,13,.96));border:1px solid var(--line);border-radius:var(--radius);padding:24px;transition:.25s}
+    .card:hover{transform:translateY(-5px);border-color:rgba(182,255,59,.38)}
+    .iconbox{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:rgba(182,255,59,.1);color:var(--green);font-size:18px;margin-bottom:20px}
+    .card h3{font-size:19px;margin-bottom:9px;letter-spacing:-.4px}
+    .card p{font-size:13px;color:var(--muted);margin-bottom:17px}
+    .price{font:700 25px 'Space Grotesk';color:var(--green)}
+    .price small{font:400 11px 'DM Sans';color:var(--muted)}
+    .text-link{display:inline-block;margin-top:15px;color:var(--green);font-size:12px;font-weight:700}
+    .festival{background:linear-gradient(120deg,rgba(182,255,59,.12),rgba(182,255,59,.025));border:1px solid rgba(182,255,59,.25);border-radius:28px;padding:38px;display:grid;grid-template-columns:1fr .8fr;gap:35px;align-items:center;overflow:hidden;position:relative}
+    .festival h2{font-size:clamp(32px,4vw,48px);margin:14px 0}
+    .festival p{color:#c0c9b9;font-size:14px;max-width:570px}
+    .festival-price{font:700 clamp(42px,6vw,66px) 'Space Grotesk';color:var(--green);line-height:1.1;margin:18px 0 5px}
+    .festival-price small{font:500 14px 'DM Sans';color:var(--muted)}
+    .checklist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:22px 0}
+    .checklist span{font-size:12px;color:#e1e8db}
+    .checklist i{color:var(--green);margin-right:7px}
+    .festival-side{background:rgba(8,10,8,.55);border:1px solid var(--line);border-radius:22px;padding:25px}
+    .festival-side h3{font-size:18px;margin-bottom:15px}
+    .festival-side ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:9px}
+    .festival-side li{font-size:12px;color:var(--muted)}
+    .festival-side li:before{content:"✦";color:var(--green);margin-right:7px}
+    .price-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .price-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px}
+    .price-card h3{font-size:17px;margin-bottom:5px}
+    .price-card .price{font-size:28px;margin:10px 0}
+    .price-card ul{list-style:none;margin:14px 0 20px}
+    .price-card li{font-size:12px;color:var(--muted);padding:6px 0;border-bottom:1px solid rgba(255,255,255,.045)}
+    .price-card li i{color:var(--green);margin-right:7px}
+    .popular{border-color:rgba(182,255,59,.55);position:relative}
+    .tag{display:inline-block;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#111;background:var(--green);padding:5px 9px;border-radius:99px;font-weight:800;margin-bottom:12px}
+    .combo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .combo{padding:23px;border-radius:19px;border:1px solid var(--line);background:var(--panel)}
+    .combo h3{font-size:18px;margin:10px 0}
+    .combo .price{font-size:29px}
+    .combo ul{list-style:none;margin:14px 0}
+    .combo li{font-size:12px;color:var(--muted);padding:5px 0}
+    .combo li:before{content:"✓";color:var(--green);margin-right:8px}
+    .portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+    .work{min-height:220px;border-radius:20px;border:1px solid var(--line);padding:22px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;position:relative;background:radial-gradient(circle at 80% 15%,rgba(182,255,59,.2),transparent 35%),linear-gradient(145deg,#1b2418,#0d110d)}
+    .work:nth-child(2){background:radial-gradient(circle at 15% 80%,rgba(182,255,59,.15),transparent 35%),linear-gradient(145deg,#1a1c25,#0d1016)}
+    .work:nth-child(3){background:radial-gradient(circle at 80% 80%,rgba(182,255,59,.16),transparent 35%),linear-gradient(145deg,#252018,#10100d)}
+    .work small{color:var(--green);text-transform:uppercase;letter-spacing:1.5px;font-size:10px}
+    .work strong{font:700 27px 'Space Grotesk';max-width:220px;line-height:1.08}
+    .work span{font-size:11px;color:var(--muted)}
+    .demo-box{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px;background:var(--panel);border:1px solid var(--line);border-radius:25px;padding:34px}
+    .demo-box h2{font-size:36px;margin:12px 0}
+    .demo-box p{font-size:13px;color:var(--muted)}
+    form{display:grid;gap:12px}
+    input,select,textarea{width:100%;background:#090d09;border:1px solid var(--line);border-radius:12px;padding:13px 14px;color:white;outline:none;font-size:13px}
+    input:focus,select:focus,textarea:focus{border-color:rgba(182,255,59,.6)}
+    textarea{min-height:95px;resize:vertical}
+    select option{background:#101510}
+    .form-note{font-size:10px;color:var(--muted)}
+    .faq{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    details{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:17px}
+    summary{cursor:pointer;font-weight:700;font-size:13px;list-style:none}
+    summary:after{content:"+";float:right;color:var(--green);font-size:18px}
+    details[open] summary:after{content:"−"}
+    details p{font-size:12px;color:var(--muted);padding-top:12px}
+    footer{border-top:1px solid var(--line);padding:45px 0 25px}
+    .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:35px}
+    footer p,footer a{font-size:12px;color:var(--muted)}
+    footer h3{font-size:14px;margin-bottom:14px}
+    .socials{display:flex;gap:10px;margin-top:17px}
+    .socials a{width:38px;height:38px;border:1px solid var(--line);border-radius:12px;display:grid;place-items:center;color:var(--green)}
+    .footer-links{display:grid;gap:8px}
+    .copyright{border-top:1px solid var(--line);margin-top:30px;padding-top:18px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:11px;color:#7f887b}
+    .float-wa{position:fixed;right:20px;bottom:20px;z-index:60;width:54px;height:54px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;font-size:25px;box-shadow:0 10px 30px rgba(37,211,102,.25)}
+    .muted{color:var(--muted)}
+
+    .free-first{padding:28px 0 10px}
+    .free-banner{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center;padding:27px 30px;border-radius:24px;background:linear-gradient(110deg,rgba(182,255,59,.16),rgba(182,255,59,.035));border:1px solid rgba(182,255,59,.38);box-shadow:0 18px 60px rgba(0,0,0,.2)}
+    .free-banner h2{font-size:clamp(25px,3vw,36px);margin:7px 0}
+    .free-banner p{font-size:13px;color:#c2cbbb;max-width:650px}
+    .free-badge{display:inline-block;background:var(--green);color:#10140b;border-radius:99px;padding:5px 10px;font-size:10px;font-weight:800;letter-spacing:1px}
+    .service-detail{padding:50px 0}
+    .service-detail:nth-of-type(even){background:rgba(255,255,255,.012)}
+    .service-detail-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;align-items:center}
+    .service-detail h2{font-size:clamp(29px,4vw,42px);margin:12px 0}
+    .service-detail p{font-size:13px;color:var(--muted);max-width:480px}
+    .mini-prices{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+    .mini-price{padding:15px 17px;background:var(--panel);border:1px solid var(--line);border-radius:15px}
+    .mini-price span{display:block;font-size:12px;color:var(--muted)}
+    .mini-price strong{display:block;color:var(--green);font:700 20px 'Space Grotesk';margin-top:3px}
+    .faq-early{padding:58px 0 30px}
+    .admin-panel{display:none;position:fixed;inset:0;z-index:100;background:#080a08;overflow:auto;padding:28px}
+    .admin-panel.active{display:block}
+    .admin-wrap{max-width:1050px;margin:25px auto}
+    .admin-top{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;margin-bottom:25px}
+    .admin-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .admin-tile{background:var(--panel);border:1px solid var(--line);padding:22px;border-radius:18px}
+    .admin-tile strong{display:block;color:var(--green);font:700 27px 'Space Grotesk'}
+    .admin-tile span{font-size:12px;color:var(--muted)}
+    .admin-warning{margin-top:20px;padding:16px;border:1px solid rgba(255,190,70,.35);background:rgba(255,190,70,.07);border-radius:14px;color:#e7d4a9;font-size:12px}
+    .admin-close{background:transparent;border:1px solid var(--line);color:white;border-radius:99px;padding:10px 15px;cursor:pointer}
+    @media(max-width:850px){.service-detail-grid{grid-template-columns:1fr}.free-banner{grid-template-columns:1fr}.admin-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:560px){.free-banner{padding:22px}.mini-prices{grid-template-columns:1fr 1fr}.admin-panel{padding:14px}.admin-grid{grid-template-columns:1fr}}
+
+    @media(max-width:850px){.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#0b0e0b;padding:20px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu-btn{display:block}.nav-cta{display:none}.hero-grid,.festival,.demo-box{grid-template-columns:1fr}.hero{padding-top:65px}.hero-art{min-height:330px}.cards,.price-grid,.combo-grid,.portfolio-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.container{width:min(100% - 28px,1140px)}nav{height:68px}.navlinks{top:68px}.brand{font-size:24px}h1{font-size:48px}.hero{padding:55px 0 50px}.hero-art{min-height:285px}.orbit{width:260px}.orbit-logo{font-size:46px}.fc1{right:-4px;top:20px}.fc2{left:-3px;bottom:25px}.fc3{right:0;bottom:0}.float-card{font-size:10px;padding:10px 12px}section{padding:60px 0}.cards,.price-grid,.combo-grid,.portfolio-grid,.faq,.footer-grid{grid-template-columns:1fr}.festival{padding:25px}.checklist{grid-template-columns:1fr}.festival-side ul{grid-template-columns:1fr 1fr}.demo-box{padding:23px}.stats strong{font-size:17px}.stats span{font-size:10px}.copyright{display:block}.copyright span{display:block;margin-top:6px}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="container"><span><i class="fa-solid fa-location-dot"></i>Serving Ara, Bihar</span><span><i class="fa-solid fa-gift"></i>Free demo available for new customers</span></div></div>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home" aria-label="CREZON home">CRE<span>Z</span>ON<span>.</span></a>
+      <div class="navlinks" id="navlinks">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#plans">Plans</a><a href="#combos">Combos</a><a href="#work">Samples</a><a href="#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20want%20to%20enquire%20about%20your%20services.">Order on WhatsApp <i class="fa-brands fa-whatsapp"></i></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation"><i class="fa-solid fa-bars"></i></button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow"><b></b> Creative Digital Studio · Ara, Bihar</div>
+          <h1>Your Ideas.<br><span>Our Creativity.</span></h1>
+          <p class="hero-copy">Apne personal Instagram ya business ko dijiye ek nayi pehchaan. CREZON par paayein posters, logo, video editing aur website services — simple prices par.</p>
+          <div class="hero-actions">
+            <a class="btn" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20want%20to%20place%20an%20order.">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+            <a class="btn secondary" href="#demo">Get Free Demo</a>
+          </div>
+          <p class="hero-note"><i class="fa-solid fa-circle-check"></i>Simple pricing &nbsp; <i class="fa-solid fa-circle-check"></i>Custom designs &nbsp; <i class="fa-solid fa-circle-check"></i>Online orders</p>
+        </div>
+        <div class="hero-art" aria-label="CREZON creative studio graphic">
+          <div class="orbit"><div class="orbit-logo">CRE<span>Z</span>ON</div></div>
+          <div class="float-card fc1"><i class="fa-solid fa-wand-magic-sparkles"></i>Creative Designs</div>
+          <div class="float-card fc2"><i class="fa-solid fa-video"></i>Reels & Videos</div>
+          <div class="float-card fc3"><i class="fa-solid fa-laptop-code"></i>Websites</div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="free-first">
+      <div class="container">
+        <div class="free-banner">
+          <div>
+            <span class="free-badge">NEW CUSTOMER OFFER · FREE</span>
+            <h2>Order se pehle <span class="accent">FREE DEMO</span> dekhein!</h2>
+            <p>Apne naam, photo ya business ke saath ek sample design request karein. Pasand aaye tabhi paid order confirm karein. Har naye interested customer ke liye ek demo; preview par watermark ho sakta hai.</p>
+          </div>
+          <a class="btn" href="#demo">Get My Free Demo <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+
+    <div class="stats"><div class="container stats-grid"><div><strong>₹99</strong><span>Designs starting from</span></div><div><strong>FREE</strong><span>Demo for new customers</span></div><div><strong>Ara</strong><span>Local service, online orders</span></div></div></div>
+
+
+    <section class="faq-early">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow"><b></b> FAQs</div><h2>Quick <span class="accent">answers.</span></h2></div>
+        <div class="faq">
+          <details><summary>Free demo kaise milega?</summary><p>Free Demo form bharein. Details WhatsApp par open hongi. Har naye interested customer ke liye ek sample demo, availability ke hisaab se.</p></details>
+          <details><summary>Yearly festival plan mein kya milega?</summary><p>₹999 annual payment mein pehle se selected major festivals ke liye aapke naam aur photo ke saath ek personalised post per included festival milega. Exact festival list booking par share hogi.</p></details>
+          <details><summary>₹84/month ka payment karna hai?</summary><p>Nahi. ₹84/month sirf ₹999 yearly price ka approximate monthly comparison hai. Payment ₹999 ek saath saal ke liye hoga.</p></details>
+          <details><summary>Website ke price mein domain aur hosting included hain?</summary><p>Nahi. Domain, hosting aur paid third-party services ki fees alag ho sakti hain. Final quote mein pehle se clear kar diya jayega.</p></details>
+          <details><summary>Kitne changes milenge?</summary><p>Revisions ki sankhya aur delivery time order confirm karne se pehle service ke hisaab se bataya jayega.</p></details>
+          <details><summary>Order kaise place karein?</summary><p>WhatsApp button par click karein, apni requirement bhejein aur price, delivery time aur final details confirm karein.</p></details>
+        </div>
+      </div>
+    </section>
+    <section id="services">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow"><b></b> What we do</div><h2>Everything your <span class="accent">brand needs.</span></h2><p>Apne liye ya apne business ke liye — jo design chahiye, uske liye CREZON se baat karein.</p></div>
+        <div class="cards">
+          <article class="card"><div class="iconbox"><i class="fa-solid fa-image"></i></div><h3>Poster & Graphic Design</h3><p>Instagram posts, festival greetings, offers aur business advertisement posters.</p><div class="price">₹99 <small>/ starting price</small></div><a class="text-link" href="#poster-design">See prices →</a></article>
+          <article class="card"><div class="iconbox"><i class="fa-solid fa-pen-nib"></i></div><h3>Logo & Branding</h3><p>Business logo, visiting card aur aapke business ke liye matching designs.</p><div class="price">₹299 <small>/ logo</small></div><a class="text-link" href="#logo-branding">See prices →</a></article>
+          <article class="card"><div class="iconbox"><i class="fa-solid fa-video"></i></div><h3>Video & Reel Editing</h3><p>Instagram reels, promotional videos aur business advertisements.</p><div class="price">₹199 <small>/ starting price</small></div><a class="text-link" href="#video-editing">See prices →</a></article>
+          <article class="card"><div class="iconbox"><i class="fa-solid fa-laptop-code"></i></div><h3>Website Development</h3><p>Basic websites for shops, restaurants, coaching centres and portfolios.</p><div class="price">₹1,999 <small>/ starting price</small></div><a class="text-link" href="#website-development">See prices →</a></article>
+          <article class="card"><div class="iconbox"><i class="fa-brands fa-instagram"></i></div><h3>Personal Instagram Posts</h3><p>Aapke naam aur photo ke saath customised posts aur festival designs.</p><div class="price">₹999 <small>/ yearly plan</small></div><a class="text-link" href="#plans">View yearly plan →</a></article>
+          <article class="card"><div class="iconbox"><i class="fa-solid fa-bullhorn"></i></div><h3>Social Media Designs</h3><p>Regular posts aur promotional creatives, taaki aapka page active dikhe.</p><div class="price">₹599 <small>/ 5 posts</small></div><a class="text-link" href="#pricing">See prices →</a></article>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="service-detail" id="poster-design">
+      <div class="container service-detail-grid">
+        <div><div class="eyebrow"><b></b> Service 01</div><h2>Poster & <span class="accent">Graphic Design</span></h2><p>Festival wishes, shop offers, coaching admission posters, sale announcements aur Instagram creatives — aasan prices par.</p><a class="btn" style="margin-top:20px" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20want%20to%20order%20a%20poster.">Order Poster</a></div>
+        <div class="mini-prices"><div class="mini-price"><span>Single poster</span><strong>₹99</strong></div><div class="mini-price"><span>Festival poster</span><strong>₹149</strong></div><div class="mini-price"><span>5 social posts</span><strong>₹599</strong></div><div class="mini-price"><span>10 social posts</span><strong>₹699</strong></div><div class="mini-price"><span>20 social posts</span><strong>₹1,199</strong></div><div class="mini-price"><span>Business banner</span><strong>₹199</strong></div></div>
+      </div>
+    </section>
+    <section class="service-detail" id="logo-branding">
+      <div class="container service-detail-grid">
+        <div><div class="eyebrow"><b></b> Service 02</div><h2>Logo & <span class="accent">Business Branding</span></h2><p>Apne shop, cafe, coaching ya startup ke liye logo, visiting card aur ek matching business look banwayein.</p><a class="btn" style="margin-top:20px" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20need%20a%20logo%20or%20branding.">Order Logo</a></div>
+        <div class="mini-prices"><div class="mini-price"><span>Basic logo</span><strong>₹299</strong></div><div class="mini-price"><span>Premium logo</span><strong>₹499</strong></div><div class="mini-price"><span>Visiting card</span><strong>₹199</strong></div><div class="mini-price"><span>Business branding</span><strong>₹999</strong></div><div class="mini-price"><span>Complete brand kit</span><strong>₹1,499</strong></div></div>
+      </div>
+    </section>
+    <section class="service-detail" id="video-editing">
+      <div class="container service-detail-grid">
+        <div><div class="eyebrow"><b></b> Service 03</div><h2>Video & <span class="accent">Reel Editing</span></h2><p>Instagram reels, product videos, shop promotions aur short business advertisements ko edit karwayein.</p><a class="btn" style="margin-top:20px" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20need%20video%20editing.">Order Video Edit</a></div>
+        <div class="mini-prices"><div class="mini-price"><span>Basic reel edit</span><strong>₹199</strong></div><div class="mini-price"><span>Premium reel edit</span><strong>₹299</strong></div><div class="mini-price"><span>Promotional video</span><strong>₹499</strong></div><div class="mini-price"><span>Business advertisement</span><strong>₹599</strong></div><div class="mini-price"><span>5 reels pack</span><strong>₹899</strong></div><div class="mini-price"><span>10 reels pack</span><strong>₹1,599</strong></div></div>
+      </div>
+    </section>
+    <section class="service-detail" id="website-development">
+      <div class="container service-detail-grid">
+        <div><div class="eyebrow"><b></b> Service 04</div><h2>Website <span class="accent">Development</span></h2><p>Shop, restaurant, coaching centre aur personal portfolio ke liye mobile-friendly website banwayein. Domain aur hosting alag ho sakte hain.</p><a class="btn" style="margin-top:20px" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20need%20a%20website.">Order Website</a></div>
+        <div class="mini-prices"><div class="mini-price"><span>Landing page</span><strong>₹999</strong></div><div class="mini-price"><span>Portfolio website</span><strong>₹1,499</strong></div><div class="mini-price"><span>Basic business website</span><strong>₹1,999</strong></div><div class="mini-price"><span>Shop / restaurant website</span><strong>₹2,499</strong></div><div class="mini-price"><span>Coaching website</span><strong>₹2,999</strong></div></div>
+      </div>
+    </section>
+
+    <section id="plans">
+      <div class="container">
+        <div class="festival">
+          <div>
+            <div class="eyebrow"><b></b> Special personal plan</div>
+            <h2>Har festival par<br><span class="accent">aapki apni post!</span></h2>
+            <p>Aapke naam aur photo ke saath personalised Instagram festival post. Har selected festival ke liye ek naya design — poore saal ke liye ek hi payment.</p>
+            <div class="festival-price">₹999 <small>/ year</small></div>
+            <p><strong style="color:var(--green2)">Approximately ₹84 per month</strong> · Payment once annually</p>
+            <div class="checklist">
+              <span><i class="fa-solid fa-check"></i>Custom name & photo</span>
+              <span><i class="fa-solid fa-check"></i>New design for each festival</span>
+              <span><i class="fa-solid fa-check"></i>Instagram post format</span>
+              <span><i class="fa-solid fa-check"></i>Story format</span>
+            </div>
+            <a class="btn" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20want%20to%20book%20the%20Yearly%20Festival%20Plan%20for%20%E2%82%B9999.">Book Yearly Plan <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="festival-side">
+            <h3>Included festival examples</h3>
+            <ul>
+              <li>New Year</li><li>Makar Sankranti</li><li>Republic Day</li><li>Holi</li><li>Eid</li><li>Ram Navami</li><li>Independence Day</li><li>Raksha Bandhan</li><li>Janmashtami</li><li>Ganesh Chaturthi</li><li>Durga Puja</li><li>Dussehra</li><li>Diwali</li><li>Chhath Puja</li><li>Christmas</li><li>Other selected days</li>
+            </ul>
+            <p style="font-size:10px;margin-top:16px">Exact festival list and delivery schedule will be shared at booking. One design per included occasion.</p>
+          </div>
+        </div>
+        <div style="margin-top:35px">
+          <div class="section-head"><div class="eyebrow"><b></b> Monthly personal plans</div><h2>Your page, <span class="accent">your style.</span></h2><p>Regular personalised posts for your Instagram profile.</p></div>
+          <div class="price-grid">
+            <article class="price-card"><h3>Personal Basic</h3><div class="price">₹299 <small>/ month</small></div><ul><li><i class="fa-solid fa-check"></i>4 personal posts</li><li><i class="fa-solid fa-check"></i>Name & photo customisation</li><li><i class="fa-solid fa-check"></i>Story designs</li></ul><a class="btn secondary" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20tell%20me%20about%20the%20Personal%20Basic%20Plan.">Enquire Now</a></article>
+            <article class="price-card popular"><span class="tag">Popular</span><h3>Creator Plan</h3><div class="price">₹599 <small>/ month</small></div><ul><li><i class="fa-solid fa-check"></i>8 personal posts</li><li><i class="fa-solid fa-check"></i>4 story designs</li><li><i class="fa-solid fa-check"></i>2 special occasion posters</li></ul><a class="btn" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20tell%20me%20about%20the%20Creator%20Plan.">Enquire Now</a></article>
+            <article class="price-card"><h3>Premium Personal</h3><div class="price">₹999 <small>/ month</small></div><ul><li><i class="fa-solid fa-check"></i>15 personal posts</li><li><i class="fa-solid fa-check"></i>5 story designs</li><li><i class="fa-solid fa-check"></i>4 special posters</li><li><i class="fa-solid fa-check"></i>4 basic reel edits</li></ul><a class="btn secondary" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20tell%20me%20about%20the%20Premium%20Personal%20Plan.">Enquire Now</a></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow"><b></b> Clear & simple pricing</div><h2>Services at <span class="accent">simple prices.</span></h2><p>Starting prices shown below. Final cost may vary with design details, video length and website features.</p></div>
+        <div class="price-grid">
+          <article class="price-card"><h3>Poster & Designing</h3><div class="price">₹99 <small>starting</small></div><ul><li><i class="fa-solid fa-check"></i>Single Instagram poster — ₹99</li><li><i class="fa-solid fa-check"></i>Festival poster — ₹149</li><li><i class="fa-solid fa-check"></i>5 social media posts — ₹599</li><li><i class="fa-solid fa-check"></i>10 social media posts — ₹699</li><li><i class="fa-solid fa-check"></i>20 social media posts — ₹1,199</li><li><i class="fa-solid fa-check"></i>Business banner — ₹199</li></ul><a class="text-link" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20need%20a%20poster%20or%20graphic%20design.">Order this service →</a></article>
+          <article class="price-card"><h3>Logo & Branding</h3><div class="price">₹299 <small>starting</small></div><ul><li><i class="fa-solid fa-check"></i>Basic logo — ₹299</li><li><i class="fa-solid fa-check"></i>Premium logo — ₹499</li><li><i class="fa-solid fa-check"></i>Visiting card — ₹199</li><li><i class="fa-solid fa-check"></i>Business branding — ₹999</li><li><i class="fa-solid fa-check"></i>Complete brand kit — ₹1,499</li></ul><a class="text-link" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20need%20logo%20or%20branding%20design.">Order this service →</a></article>
+          <article class="price-card"><h3>Video Editing</h3><div class="price">₹199 <small>starting</small></div><ul><li><i class="fa-solid fa-check"></i>Basic reel — ₹199</li><li><i class="fa-solid fa-check"></i>Premium reel — ₹299</li><li><i class="fa-solid fa-check"></i>Promotional video — ₹499</li><li><i class="fa-solid fa-check"></i>Business advertisement — ₹599</li><li><i class="fa-solid fa-check"></i>5 reels — ₹899</li><li><i class="fa-solid fa-check"></i>10 reels — ₹1,599</li></ul><a class="text-link" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20need%20video%20or%20reel%20editing.">Order this service →</a></article>
+          <article class="price-card"><h3>Website Development</h3><div class="price">₹1,999 <small>starting</small></div><ul><li><i class="fa-solid fa-check"></i>Landing page — ₹999</li><li><i class="fa-solid fa-check"></i>Portfolio website — ₹1,499</li><li><i class="fa-solid fa-check"></i>Basic business website — ₹1,999</li><li><i class="fa-solid fa-check"></i>Shop/restaurant website — ₹2,499</li><li><i class="fa-solid fa-check"></i>Coaching website — ₹2,999</li></ul><a class="text-link" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20need%20a%20business%20website.">Order this service →</a></article>
+          <article class="price-card"><h3>Business Social Media</h3><div class="price">₹599 <small>/ 5 posts</small></div><ul><li><i class="fa-solid fa-check"></i>5 posts — ₹599</li><li><i class="fa-solid fa-check"></i>10 posts — ₹699</li><li><i class="fa-solid fa-check"></i>20 posts — ₹1,199</li><li><i class="fa-solid fa-check"></i>Instagram profile setup — ask for quote</li></ul><a class="text-link" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20need%20social%20media%20designs.">Order this service →</a></article>
+          <article class="price-card"><h3>Need something custom?</h3><div class="price">Let's talk</div><ul><li><i class="fa-solid fa-check"></i>Custom design requests</li><li><i class="fa-solid fa-check"></i>Bulk orders</li><li><i class="fa-solid fa-check"></i>Event promotions</li><li><i class="fa-solid fa-check"></i>Monthly business plans</li></ul><a class="text-link" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20have%20a%20custom%20project.">Get a quote →</a></article>
+        </div>
+        <p class="muted" style="font-size:11px;margin-top:16px">Note: Website domain, hosting, paid plugins and other third-party charges are extra. All services, delivery time, revisions and final scope will be confirmed before order.</p>
+      </div>
+    </section>
+
+    <section id="combos">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow"><b></b> Value for businesses</div><h2>Choose a <span class="accent">business combo.</span></h2><p>Ek saath multiple services lene par simple package options.</p></div>
+        <div class="combo-grid">
+          <article class="combo"><span class="tag">Starter</span><h3>Naya Business Pack</h3><div class="price">₹499</div><ul><li>Basic business logo</li><li>2 social media posters</li><li>Visiting card design</li></ul><a class="text-link" href="https://wa.me/919296408349?text=I%20want%20the%20Naya%20Business%20Pack%20for%20%E2%82%B9499.">Choose package →</a></article>
+          <article class="combo"><span class="tag">For local shops</span><h3>Shop Promotion Pack</h3><div class="price">₹999</div><ul><li>Business logo</li><li>5 social media posters</li><li>2 promotional reels</li><li>Business banner</li></ul><a class="text-link" href="https://wa.me/919296408349?text=I%20want%20the%20Shop%20Promotion%20Pack%20for%20%E2%82%B9999.">Choose package →</a></article>
+          <article class="combo"><span class="tag">Social media</span><h3>Social Media Pack</h3><div class="price">₹1,499</div><ul><li>10 social media posters</li><li>3 promotional reels</li><li>Instagram profile setup</li></ul><a class="text-link" href="https://wa.me/919296408349?text=I%20want%20the%20Social%20Media%20Pack%20for%20%E2%82%B91%2C499.">Choose package →</a></article>
+          <article class="combo"><h3>Digital Presence Pack</h3><div class="price">₹2,499</div><ul><li>Business logo</li><li>Basic business website</li><li>5 social media posters</li><li>2 promotional reels</li></ul><a class="text-link" href="https://wa.me/919296408349?text=I%20want%20the%20Digital%20Presence%20Pack%20for%20%E2%82%B92%2C499.">Choose package →</a></article>
+          <article class="combo"><span class="tag">Complete</span><h3>Complete Business Pack</h3><div class="price">₹4,999</div><ul><li>Business branding</li><li>Business website</li><li>15 social media posters</li><li>5 promotional reels</li><li>Visiting card design</li></ul><a class="text-link" href="https://wa.me/919296408349?text=I%20want%20the%20Complete%20Business%20Pack%20for%20%E2%82%B94%2C999.">Choose package →</a></article>
+          <article class="combo"><h3>Custom Package</h3><div class="price">Your budget</div><ul><li>Tell us what you need</li><li>Choose the services</li><li>Get a custom quote</li></ul><a class="text-link" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20please%20make%20a%20custom%20package%20for%20me.">Ask for a package →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow"><b></b> Design showcase</div><h2>Ideas made <span class="accent">visual.</span></h2><p>Yahan CREZON ke sample concepts dikhaye gaye hain. Actual client work aur portfolio pieces milne par in cards ko real project images se replace karein.</p></div>
+        <div class="portfolio-grid">
+          <div class="work"><small>Social media design</small><strong>Make your<br>offer stand out.</strong><span>Sample concept · Promotional poster</span></div>
+          <div class="work"><small>Personal Instagram</small><strong>Your day.<br>Your identity.</strong><span>Sample concept · Personal post</span></div>
+          <div class="work"><small>Business branding</small><strong>Look clear.<br>Look memorable.</strong><span>Sample concept · Brand identity</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="demo">
+      <div class="container">
+        <div class="demo-box">
+          <div><div class="eyebrow"><b></b> Free sample offer</div><h2>See a demo <span class="accent">first.</span></h2><p>Order karne se pehle ek sample design request karein. Form bharein — WhatsApp par message ready ho jayega.</p><div style="margin-top:22px;color:var(--green);font-size:13px;font-weight:700"><i class="fa-solid fa-gift"></i> One free demo design for each new interested customer.</div><p style="font-size:11px;margin-top:10px">Free demo par watermark ho sakta hai. Final high-quality file paid order confirm hone ke baad milegi. Demo requests subject to availability.</p></div>
+          <form id="demoForm">
+            <input id="customerName" type="text" placeholder="Aapka naam" required>
+            <input id="customerBusiness" type="text" placeholder="Business / Instagram name (optional)">
+            <select id="customerService" required>
+              <option value="">Kis cheez ka demo chahiye?</option>
+              <option>Personal Instagram Post</option><option>Festival Poster</option><option>Business Advertisement Poster</option><option>Logo Design</option><option>Other Design</option>
+            </select>
+            <textarea id="customerDetails" placeholder="Design mein kya chahiye? (e.g. photo, colours, text)"></textarea>
+            <button class="btn" type="submit">Request Free Demo <i class="fa-brands fa-whatsapp"></i></button>
+            <span class="form-note">Submit karne par WhatsApp khulega. Aap message bhejne se pehle details check kar sakte hain.</span>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow"><b></b> Let's get started</div><h2>Ready to make something <span class="accent">great?</span></h2><p>Apni requirement bhejein. CREZON se WhatsApp ya Instagram par contact karein.</p></div>
+        <div class="cards">
+          <a class="card" href="https://wa.me/919296408349"><div class="iconbox"><i class="fa-brands fa-whatsapp"></i></div><h3>WhatsApp</h3><p>Message us for orders, pricing and enquiries.</p><div class="price" style="font-size:18px">92964 08349</div></a>
+          <a class="card" href="https://instagram.com/crezon_ara" target="_blank" rel="noopener"><div class="iconbox"><i class="fa-brands fa-instagram"></i></div><h3>Instagram</h3><p>Follow CREZON and view updates and designs.</p><div class="price" style="font-size:18px">@crezon_ara</div></a>
+          <div class="card"><div class="iconbox"><i class="fa-solid fa-location-dot"></i></div><h3>Our Service Area</h3><p>Local businesses and customers in Ara, Bihar. Online enquiries are welcome.</p><div class="price" style="font-size:18px">Ara, Bihar</div></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div><a class="brand" href="#home">CRE<span>Z</span>ON<span>.</span></a><p style="max-width:310px;margin-top:14px">Aapke personal Instagram aur business ke liye creative designs, video editing aur websites.</p><div class="socials"><a href="https://instagram.com/crezon_ara" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a><a href="https://wa.me/919296408349" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a></div></div>
+        <div><h3>Quick Links</h3><div class="footer-links"><a href="#services">Services</a><a href="#plans">Personal Plans</a><a href="#pricing">Pricing</a><a href="#combos">Business Combos</a><a href="#demo">Free Demo</a></div></div>
+        <div><h3>Contact</h3><div class="footer-links"><a href="https://wa.me/919296408349">WhatsApp: 92964 08349</a><a href="https://instagram.com/crezon_ara">@crezon_ara</a><p>Ara, Bihar, India</p></div></div>
+      </div>
+      <div class="copyright"><span>© <span id="year"></span> CREZON. All rights reserved.</span><span>Designed with creativity in Ara, Bihar.</span></div>
+    </div>
+  </footer>
+  <a class="float-wa" href="https://wa.me/919296408349?text=Hi%20CREZON%2C%20I%20want%20to%20enquire." aria-label="Chat on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
+
+  <div class="admin-panel" id="adminPanel" aria-hidden="true">
+    <div class="admin-wrap">
+      <div class="admin-top"><div><div class="eyebrow"><b></b> CREZON private area · Preview</div><h2 style="font-size:34px;margin-top:12px">Admin <span class="accent">Dashboard</span></h2><p class="muted" style="font-size:12px;margin-top:5px">Website management interface preview</p></div><button class="admin-close" id="closeAdmin">Close panel ×</button></div>
+      <div class="admin-grid">
+        <div class="admin-tile"><strong>Services</strong><span>Manage service names and prices</span></div>
+        <div class="admin-tile"><strong>Packages</strong><span>Update monthly and yearly plans</span></div>
+        <div class="admin-tile"><strong>Enquiries</strong><span>Review customer demo requests</span></div>
+        <div class="admin-tile"><strong>Portfolio</strong><span>Add or replace sample designs</span></div>
+        <div class="admin-tile"><strong>Website</strong><span>Edit contact details and page content</span></div>
+        <div class="admin-tile"><strong>Offers</strong><span>Update launch offers and promotions</span></div>
+      </div>
+      <div class="admin-warning"><strong>Important:</strong> This is only an admin dashboard design preview. It is not protected and does not save or receive customer data yet. A real private admin panel needs secure login plus a backend/database (for example, Supabase). Do not put passwords, customer details or private data in this static HTML file.</div>
+    </div>
+  </div>
+
+  <script>
+
+    const adminPanel=document.getElementById('adminPanel');
+    function showAdminPreview(){
+      const show=window.location.hash==='#admin';
+      adminPanel.classList.toggle('active',show);
+      adminPanel.setAttribute('aria-hidden',String(!show));
+    }
+    document.getElementById('closeAdmin').addEventListener('click',()=>{
+      history.replaceState(null,'',window.location.pathname+window.location.search);
+      showAdminPreview();
+    });
+    window.addEventListener('hashchange',showAdminPreview);
+    showAdminPreview();
+
+    const menuBtn=document.getElementById('menuBtn');
+    const navlinks=document.getElementById('navlinks');
+    menuBtn.addEventListener('click',()=>navlinks.classList.toggle('open'));
+    navlinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navlinks.classList.remove('open')));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('demoForm').addEventListener('submit',function(e){
+      e.preventDefault();
+      const name=document.getElementById('customerName').value.trim();
+      const business=document.getElementById('customerBusiness').value.trim();
+      const service=document.getElementById('customerService').value;
+      const details=document.getElementById('customerDetails').value.trim();
+      const message=`Hi CREZON! I want to request my free demo.\\nName: ${name}\\nBusiness/Instagram: ${business||'Not provided'}\\nDemo needed: ${service}\\nDetails: ${details||'Not provided'}`;
+      window.open('https://wa.me/919296408349?text='+encodeURIComponent(message),'_blank','noopener');
+    });
+  </script>
+</body>
+</html>
